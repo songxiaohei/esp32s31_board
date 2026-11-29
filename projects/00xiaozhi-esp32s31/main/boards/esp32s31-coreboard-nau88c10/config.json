@@ -1,0 +1,9 @@
+{
+    "type": "esp32s31-coreboard-nau88c10",
+    "target": "esp32s31",
+    "builds": [
+        {
+            "name": "esp32s31-coreboard-nau88c10"
+        }
+    ]
+}

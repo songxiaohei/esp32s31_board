@@ -1,0 +1,46 @@
+# Vendored copy of jorgecis/irremoteidf 1.0.0 (commit 649a3ed).
+# Local changes vs. the registry version:
+# 1. targets: added esp32s31. The registry metadata omits it, so the version
+#    solver rejects ^1.0.0 with "no versions ... match" on that target.
+# 2. CMakeLists.txt: "REQUIRES driver" replaced with the split esp_driver_*
+#    components; the IDF >= 6 shim 'driver' component only carries legacy
+#    i2c/touch/twai headers and does not propagate gpio/ledc include paths.
+dependencies:
+  idf:
+    version: '>=5.0'
+description: Send and receive infrared (IR) signals on ESP-IDF. Supports 130 consumer
+  IR protocols, including full state/climate control for 60+ air conditioner brands.
+  Ported from IRremoteESP8266.
+documentation: https://github.com/jorgecis/IRremoteIDF#readme
+files:
+  exclude:
+  - lib/**/*
+  - test/**/*
+  - tools/**/*
+  - .github/**/*
+issues: https://github.com/jorgecis/IRremoteIDF/issues
+license: LGPL-2.1-only
+repository: git://github.com/jorgecis/IRremoteIDF.git
+repository_info:
+  commit_sha: 649a3ed281c73fcf4de1213793c47949d8c4245b
+  path: .
+tags:
+- infrared
+- remote-control
+- hvac
+- air-conditioner
+- climate
+- ledc
+targets:
+- esp32
+- esp32s2
+- esp32s3
+- esp32c2
+- esp32c3
+- esp32c5
+- esp32c6
+- esp32h2
+- esp32p4
+- esp32s31
+url: https://github.com/jorgecis/IRremoteIDF
+version: 1.0.0
